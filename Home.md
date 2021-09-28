@@ -1,9 +1,9 @@
 # Mailboxes Wiki
 ## Useful Links For Server Owners and Players
 - [What is Mailboxes?](https://github.com/dmccoystephenson/Mailboxes/wiki/What-is-this%3F)
-- [User Guide](https://github.com/dmccoystephenson/Mailboxes/wiki/Guide)
+- [User Guide](https://github.com/dmccoystephenson/Mailboxes/wiki/Guide)  (coming soon)
 - [List of Commands](https://github.com/dmccoystephenson/Mailboxes/wiki/Commands)
-- [FAQ](https://github.com/dmccoystephenson/Mailboxes/wiki/FAQ)
+- [FAQ](https://github.com/dmccoystephenson/Mailboxes/wiki/FAQ) (coming soon)
 - [Major Version Changes](https://github.com/dmccoystephenson/Mailboxes/wiki/Major-Version-Changes) (coming soon)
 - [Releases](https://github.com/dmccoystephenson/Mailboxes/releases)
 
