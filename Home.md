@@ -17,4 +17,4 @@
 Please fill out a bug report [here](https://github.com/dmccoystephenson/Mailboxes/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
 
 ## bStats
-You can view the bStats page for this plugin [here](https://bstats.org/plugin/bukkit/Mailboxes/12902).
+You can view the bStats page for this plugin [here](https://bstats.org/plugin/bukkit/Activity%20Tracker/12983).
