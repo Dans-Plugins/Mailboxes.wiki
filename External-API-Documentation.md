@@ -1,5 +1,5 @@
 # Download
-The API is available in the latest version of the plugin, which can be downloaded [here](https://github.com/dmccoystephenson/Mailbox/releases/).
+The API is available in the latest version of the plugin, which can be downloaded [here](https://github.com/dmccoystephenson/Mailboxes/releases/).
 
 # Adding the JAR to a Maven project in IntelliJ
 1) Copy the JAR into a folder in your project.
