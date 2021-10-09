@@ -21,7 +21,7 @@ The API is available in the latest version of the plugin, which can be downloade
 The location of the primary class for the API is "src/main/java/dansplugins/mailboxes/externalapi/MailboxesAPI.java".
 
 # Projects Using the External API
-1) [Medieval Roleplay Engine](https://github.com/dmccoystephenson/MedievalRoleplayEngine)
+1) [Medieval Roleplay Engine](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine)
 
 # Integrator Class
 When using this API, I have preferred to use an integrator class to check if the API is available and to get the API itself. [Here](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/blob/master/src/main/java/dansplugins/rpsystem/integrators/MailboxesIntegrator.java) is an example of one such class. Feel free to use this in your own projects.
